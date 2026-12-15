@@ -1,0 +1,9 @@
+query_id,query_text,relevant_docs
+Q1,informasi dan transaksi elektronik uu ite,"JDIH-0008,JDIH-0009,JDIH-0016,JDIH-0019,JDIH-0022,JDIH-0025,JDIH-0035,JDIH-0050"
+Q2,penyelenggaraan sistem dan transaksi elektronik pse,"JDIH-0008,JDIH-0016,JDIH-0025,JDIH-0035,JDIH-0065,JDIH-0089,JDIH-0215,JDIH-0272"
+Q3,perlindungan data pribadi dalam sistem elektronik,"JDIH-0035,JDIH-0301,JDIH-0331,JDIH-0332,JDIH-0431,JDIH-0435,JDIH-0443,JDIH-0454"
+Q4,tanda tangan elektronik dan sertifikat elektronik,"JDIH-0215,JDIH-0334,JDIH-0336,JDIH-0342,JDIH-0432,JDIH-0451,JDIH-0495,JDIH-0503"
+Q5,pemberantasan perjudian online dan konten negatif internet,"JDIH-0087,JDIH-0299,JDIH-0331,JDIH-0443,JDIH-0495,JDIH-0512,JDIH-0524,JDIH-0580"
+Q6,sertifikasi alat dan perangkat telekomunikasi,"JDIH-0001,JDIH-0004,JDIH-0005,JDIH-0006,JDIH-0007,JDIH-0011,JDIH-0012,JDIH-0017"
+Q7,spektrum frekuensi radio dan izin stasiun radio,"JDIH-0001,JDIH-0004,JDIH-0005,JDIH-0006,JDIH-0007,JDIH-0012,JDIH-0013,JDIH-0017"
+Q8,keterbukaan informasi publik dan pelayanan publik,"JDIH-0001,JDIH-0002,JDIH-0004,JDIH-0006,JDIH-0008,JDIH-0015,JDIH-0022,JDIH-0023"
